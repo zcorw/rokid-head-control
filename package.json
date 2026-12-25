@@ -1,0 +1,38 @@
+{
+  "name": "rokid-head-control",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "repository": { "type": "git", "url": "git+https://github.com/zcorw/rokid-head-control.git" },
+  "homepage": "https://github.com/zcorw/rokid-head-control#readme",
+  "bugs": "https://github.com/zcorw/rokid-head-control/issues",
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "bin": { "rokid-head-control": "cli.mjs" },
+  "engines": { "node": ">=22" },
+  "description": "Dependency-free head-gesture control toolkit for Rokid AIUI Pages (four-way, left-right, and up-down modes).",
+  "type": "module",
+  "main": "./head-control.js",
+  "exports": "./head-control.js",
+  "types": "./head-control.d.ts",
+  "files": [
+    "head-control.js",
+    "head-control.d.ts",
+    "cli.mjs",
+    "agent.mjs",
+    "copy-to-agent.mjs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "rokid",
+    "aiui",
+    "ink",
+    "head-control",
+    "head-gesture",
+    "gyroscope",
+    "ar-glasses"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
